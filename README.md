@@ -38,9 +38,9 @@ cd web && npm ci && npm run build && npm run serve   # http://127.0.0.1:8080/atl
 npm test                                             # Playwright, bureau + mobile + sans WebGL
 ```
 
-## Publier sur GitHub Pages (après accord)
+## Site en ligne
 
-Rien n’a été publié. Pour publier : créer un dépôt `atlas-thes-chine`, pousser la branche `main`, puis dans *Settings → Pages* choisir la source **GitHub Actions**. Le workflow `pages.yml` (actions épinglées par SHA, permissions `contents: read`, `pages: write`, `id-token: write`) assemble `web/dist` depuis les données versionnées, lance les tests Playwright et déploie sous `https://<compte>.github.io/atlas-thes-chine/`. Tous les chemins du site sont relatifs.
+https://leosallanon.github.io/atlas-thes-chine/ — publié par GitHub Actions à chaque push sur `main` touchant `web/` (source Pages : **GitHub Actions**). Le workflow `pages.yml` (actions épinglées par SHA, permissions `contents: read`, `pages: write`, `id-token: write`) assemble `web/dist` depuis les données versionnées, lance les tests Playwright et déploie sous `https://<compte>.github.io/atlas-thes-chine/`. Tous les chemins du site sont relatifs.
 
 ## Choix de représentation
 

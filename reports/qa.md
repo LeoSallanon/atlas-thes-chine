@@ -6,7 +6,7 @@
 
 - Livraison **complète** pour la planche (PDF, SVG, PNG), le site, la base, les rapports et le workflow.
 - Aucun FAIL bloquant ouvert. Écarts assumés et limites : voir « Écarts et limites » et « Actions restantes ».
-- Rien n’a été publié : pas de dépôt distant, pas de GitHub Pages (consigne du commanditaire).
+- Publication autorisée par Léo le 2026-11-30 : dépôt public LeoSallanon/atlas-thes-chine, site https://leosallanon.github.io/atlas-thes-chine/.
 
 ## 1. Corpus des thés
 
@@ -75,7 +75,7 @@ Exécuté : `npm run build && npm test` (Playwright 1.63, Chromium, serveur stat
 | Aucun secret, aucun contenu fictif dans le build | PASS | recherche d’e-mails / clés : seuls « tokens » (jetons de design) |
 | Valeurs et sources identiques au PDF | PASS | même `atlas.json` |
 | Audit d’accessibilité outillé (axe, lecteur d’écran réel) | NON TESTÉ | contrôles automatisés maison seulement |
-| Déploiement GitHub Pages réel | NON TESTÉ | non autorisé ; workflow écrit, actions épinglées par SHA (vérifiées par `git ls-remote`) |
+| Déploiement GitHub Pages réel | PASS | autorisé par Léo le 2026-11-30 ; run Actions 46410781912 : build, 40/40 tests Playwright et déploiement réussis ; https://leosallanon.github.io/atlas-thes-chine/ et data/atlas.json répondent 200 |
 
 ## 5. Reproductibilité
 
@@ -98,6 +98,5 @@ Exécuté : `npm run build && npm test` (Playwright 1.63, Chromium, serveur stat
 
 ## Actions restantes
 
-1. Autorisation du commanditaire pour créer le dépôt distant et activer GitHub Pages.
-2. Épreuve d’impression A3.
-3. Deuxième passe documentaire sur les lieux imprécis et les registres CNIPA (voir fin de `tea_audit.md`).
+1. Épreuve d’impression A3.
+2. Deuxième passe documentaire sur les lieux imprécis et les registres CNIPA (voir fin de `tea_audit.md`).
