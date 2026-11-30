@@ -1,0 +1,10 @@
+---
+name: atlas-publishing
+description: Compose une planche A3 vectorielle et un atlas web statique MapLibre à partir d'une source canonique, avec styles et publication GitHub Pages.
+---
+# Production éditoriale
+Lire BRIEF.md. Créer tokens de palette et légendes communs (famille, âge, statut, rôles des villes). Réserver les teintes saturées aux thés ; fond topographique et annotations discrets. Construire palette perceptuelle OKLCH/LCh, tester gamut sRGB, contraste et impression. Pour les blancs, contour sombre et chiffre d'âge. Carte principale + encarts ou index. Éviter les labels croisés ; les déports de labels ont traits de rappel et ne déplacent pas le point réel.
+
+PDF : QGIS QgsPrintLayout et QgsLayoutExporter si installé ; sinon GeoPandas/Matplotlib avec dimensions exactes 420/25.4 × 297/25.4 pouces, polices incorporées, export PDF/SVG, sans bbox_inches='tight' qui modifie le format. Rasteriser uniquement les couches qui le nécessitent ; relief à résolution effective adaptée, DPI 300. Contrôler le fichier PDF produit et sa MediaBox. Produire PNG 300 dpi et aperçu. Inclure légende, convention territoriale, date, sources et renvoi à l'audit. Le PDF doit être utilisable sans web.
+
+Web : MapLibre GL JS avec Vite ou build statique équivalent, données dérivées locales et fichiers de styles documentés. Pour PMTiles ou tuiles raster, vérifier support des range requests, CORS et hosting ; alternative GeoJSON + petites images/tuiles prétraitées. Ne pas rendre le projet dépendant d'un serveur de tuiles gratuit sans vérifier ses conditions. Filtres famille et âge, choix original/révisé, recherche et alias, fiches, visibilité des couches, légende dynamique, PDF téléchargeable, tableau accessible. Synchroniser styles et données depuis le même référentiel. Respecter les chemins GitHub Pages préfixés, pas de secrets. Documenter commandes build/test. Préparer workflow Pages avec permissions minimales (contents read, pages write, id-token write), dépendances épinglées ; ne publier qu'avec accord explicite. Documenter l'URL attendue, sans prétendre qu'elle est active.

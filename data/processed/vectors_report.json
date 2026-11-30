@@ -1,0 +1,169 @@
+{
+ "layers": {
+  "countries": {
+   "features": 38,
+   "invalid_before_fix": 0,
+   "bounds": [
+    64.0,
+    4.0,
+    146.0,
+    58.0
+   ],
+   "note": "Natural Earth admin-0 v5.x, convention de facto (contrôle effectif)"
+  },
+  "provinces": {
+   "features": 35,
+   "invalid_before_fix": 0,
+   "bounds": [
+    73.602,
+    15.775,
+    134.773,
+    53.569
+   ],
+   "note": "Natural Earth admin-1 ; HK, Macao, Taïwan dissous au niveau entité"
+  },
+  "province_lines": {
+   "features": 76,
+   "invalid_before_fix": 0,
+   "bounds": [
+    78.957,
+    21.575,
+    131.253,
+    53.317
+   ],
+   "note": "Natural Earth admin-1 lines (Chine)"
+  },
+  "boundaries_land": {
+   "features": 93,
+   "invalid_before_fix": 0,
+   "bounds": [
+    46.478,
+    0.851,
+    145.941,
+    55.435
+   ],
+   "note": "Natural Earth admin-0 boundary lines land"
+  },
+  "boundaries_disputed": {
+   "features": 22,
+   "invalid_before_fix": 0,
+   "bounds": [
+    68.132,
+    4.41,
+    117.634,
+    36.894
+   ],
+   "note": "Natural Earth lignes de limites contestées"
+  },
+  "disputed_areas": {
+   "features": 26,
+   "invalid_before_fix": 0,
+   "bounds": [
+    69.842,
+    4.231,
+    148.856,
+    45.528
+   ],
+   "note": "Natural Earth zones contestées (administration / revendication)"
+  },
+  "coastline": {
+   "features": 677,
+   "invalid_before_fix": 0,
+   "bounds": [
+    64.0,
+    4.0,
+    146.0,
+    58.0
+   ],
+   "note": ""
+  },
+  "land": {
+   "features": 9,
+   "invalid_before_fix": 0,
+   "bounds": [
+    64.0,
+    4.0,
+    146.0,
+    58.0
+   ],
+   "note": ""
+  },
+  "minor_islands": {
+   "features": 668,
+   "invalid_before_fix": 0,
+   "bounds": [
+    79.059,
+    4.12,
+    145.947,
+    46.285
+   ],
+   "note": ""
+  },
+  "lakes": {
+   "features": 259,
+   "invalid_before_fix": 1,
+   "bounds": [
+    64.038,
+    7.114,
+    140.769,
+    57.942
+   ],
+   "note": ""
+  },
+  "rivers": {
+   "features": 301,
+   "invalid_before_fix": 0,
+   "bounds": [
+    58.314,
+    2.982,
+    143.179,
+    72.294
+   ],
+   "note": ""
+  },
+  "regions_physical": {
+   "features": 176,
+   "invalid_before_fix": 0,
+   "bounds": [
+    -180.0,
+    -11.359,
+    179.988,
+    81.28
+   ],
+   "note": ""
+  },
+  "peaks": {
+   "features": 152,
+   "invalid_before_fix": 0,
+   "bounds": [
+    64.188,
+    4.25,
+    145.679,
+    57.621
+   ],
+   "note": ""
+  },
+  "marine": {
+   "features": 51,
+   "invalid_before_fix": 0,
+   "bounds": [
+    -180.0,
+    -60.533,
+    180.0,
+    59.77
+   ],
+   "note": ""
+  },
+  "ne_places": {
+   "features": 1443,
+   "invalid_before_fix": 0,
+   "bounds": [
+    64.078,
+    4.012,
+    145.751,
+    57.99
+   ],
+   "note": ""
+  }
+ }
+}

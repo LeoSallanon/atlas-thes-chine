@@ -1,0 +1,14 @@
+{
+ "tiles_requested": 3112,
+ "tiles_cached": 3112,
+ "extent": [
+  64,
+  4,
+  146,
+  58
+ ],
+ "res_deg": 0.01,
+ "source": "https://copernicus-dem-90m.s3.amazonaws.com/",
+ "product": "Copernicus DEM GLO-90 (COP-DEM_GLO-90-DGED), COG AWS Open Data",
+ "method": "overview read + average resampling to 0.01 deg"
+}

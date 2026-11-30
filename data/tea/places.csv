@@ -1,0 +1,45 @@
+place_id,name_fr,name_pinyin,name_zh,province,country_code,place_type,lon,lat,geom_kind,spatial_precision_km,coord_source_id,coord_detail,notes,crs
+PL01,Hangzhou (lac de l’Ouest),Hángzhōu,杭州,Zhejiang,CN,ville (point représentatif),120.16142,30.29365,point,10,G01,"GeoNames « Hangzhou », admin2 3301",Le village de Longjing (lac de l’Ouest) se trouve dans la municipalité ; ses coordonnées propres n’ont pas été obtenues d’une source consultée.,EPSG:4326
+PL02,"Suzhou (monts Dongting, lac Tai)",Sūzhōu,苏州,Jiangsu,CN,ville (point représentatif),120.59538,31.30408,point,50,G01,"GeoNames « Suzhou », admin2 3205","Les monts Dongting (rive du lac Tai, ouest de Suzhou) ne sont pas géoréférencés : point de la ville, précision faible.",EPSG:4326
+PL03,Massif du Huangshan,Huángshān,黄山,Anhui,CN,massif,118.16667,30.125,point,15,G02,https://en.wikipedia.org/wiki/Huangshan,Coordonnées de l’infobox (section « point culminant » du massif).,EPSG:4326
+PL04,District de Huangshan (Taiping),Huángshān qū,黄山区,Anhui,CN,district,118.1416,30.2729,point,20,G02,https://en.wikipedia.org/wiki/Huangshan_District,Siège : divergence Gantang / Jintai dans l’article.,EPSG:4326
+PL05,Xian de Jinzhai,Jīnzhài xiàn,金寨县,Anhui,CN,xian,115.934,31.727,point,25,G02,https://en.wikipedia.org/wiki/Jinzhai_County,Mont Qiyun cité par S23.,EPSG:4326
+PL06,Lu’an,Lù’ān,六安,Anhui,CN,ville,116.51688,31.73561,point,10,G01,"GeoNames « Lu’an », admin2 3415",,EPSG:4326
+PL07,Xinyang,Xìnyáng,信阳,Henan,CN,ville,114.06556,32.12278,point,20,G01,"GeoNames « Xinyang », admin2 4107","Monts Cheyun, Jiyun, Tianyun (S04) non géoréférencés.",EPSG:4326
+PL08,Xian d’Anji,Ānjí xiàn,安吉县,Zhejiang,CN,xian (siège),119.67139,30.63,point,20,G02,https://en.wikipedia.org/wiki/Anji_County,Siège du xian (Changshuo).,EPSG:4326
+PL09,"Ya’an (district de Mingshan, mont Mengding)",Yǎ’ān,雅安,Sichuan,CN,ville (point représentatif),102.999,29.98521,point,30,G01,"GeoNames « Ya’an », admin2 5118","Le mont Mengding (district de Mingshan, S10) n’a pas pu être géoréférencé ; point de la ville de Ya’an.",EPSG:4326
+PL10,Enshi,Ēnshī,恩施,Hubei,CN,ville,109.48333,30.3,point,20,G01,"GeoNames « Enshi », admin2 4228",Aire IG = ville d’Enshi (S28).,EPSG:4326
+PL11,Île de Junshan (lac Dongting),Jūnshān dǎo,君山岛,Hunan,CN,île,113.0025,29.355,point,2,G02,https://en.wikipedia.org/wiki/Junshan_Island,,EPSG:4326
+PL12,Xian de Huoshan,Huòshān xiàn,霍山县,Anhui,CN,xian,116.267,31.267,point,20,G02,https://en.wikipedia.org/wiki/Huoshan_County,,EPSG:4326
+PL13,Fuzhou,Fúzhōu,福州,Fujian,CN,ville,119.30611,26.06139,point,15,G01,"GeoNames « Fuzhou », admin2 3501",,EPSG:4326
+PL14,Hengzhou (ex-xian de Heng),Héngzhōu,横州,Guangxi,CN,ville-xian,109.25713,22.68314,point,15,G01,"GeoNames « Heng », admin2 4501 ; concordant avec Wikipédia Hengzhou,_Guangxi (22.6799, 109.2614)",Xian de Heng renommé Hengzhou en 2021 (S24).,EPSG:4326
+PL15,Fuding,Fúdǐng,福鼎,Fujian,CN,ville,120.21399,27.32734,point,20,G01,"GeoNames « Fuding », admin2 3509",Mont Taimu (S31) non géoréférencé.,EPSG:4326
+PL16,Xian de Zhenghe (Xiongshan),Zhènghé xiàn,政和县,Fujian,CN,xian (siège),118.85711,27.36439,point,20,G01,"GeoNames « Xiongshan », admin2 3507",Xiongshan = siège du xian (rattachement par code admin2 de Nanping).,EPSG:4326
+PL17,Anxi,Ānxī,安溪,Fujian,CN,xian,118.18203,25.05706,point,20,G01,"GeoNames « Anxi », admin2 3505",,EPSG:4326
+PL18,Canton d’Alishan,Ālǐshān xiāng,阿里山鄉,Chiayi (Taïwan),TW,canton,120.8,23.35,point,15,G02,"https://en.wikipedia.org/wiki/Alishan,_Chiayi",,EPSG:4326
+PL19,District de Heping (Lishan),Hépíng qū,和平區,Taichung (Taïwan),TW,district,121.15,24.2667,point,25,G02,"https://en.wikipedia.org/wiki/Heping_District,_Taichung",Rattachement de Lishan à ce district non vérifié dans une source consultée.,EPSG:4326
+PL20,Col de Dayuling,Dàyǔlǐng,大禹嶺,Hualien (Taïwan),TW,col,121.31,24.1807,point,5,G02,https://en.wikipedia.org/wiki/Dayuling,Col (2 565 m).,EPSG:4326
+PL22,Chaozhou (mont Fenghuang),Cháozhōu,潮州,Guangdong,CN,ville (point représentatif),116.62262,23.65396,point,35,G01,"GeoNames « Chaozhou », admin2 4451",Le mont Fenghuang et le village de Wudong (S34) ne sont pas géoréférencés ; leur rattachement à Chaozhou n’est pas établi par une source lue.,EPSG:4326
+PL23,Xian de Fengqing,Fèngqìng xiàn,凤庆县,Yunnan,CN,xian,99.928,24.58,point,25,G02,https://en.wikipedia.org/wiki/Fengqing_County,,EPSG:4326
+PL24,Xian de Qimen,Qímén xiàn,祁门县,Anhui,CN,xian (siège),117.71937,29.84431,point,25,G01,"GeoNames « Qishan », admin2 3410 ; concordant avec Wikipédia Qimen_County (29.854, 117.717)",Luxi (sud du xian) non géoréférencé.,EPSG:4326
+PL25,Monts Wuyi,Wǔyí shān,武夷山,Fujian,CN,massif,117.683,27.717,point,25,G02,https://en.wikipedia.org/wiki/Wuyi_Mountains,Coordonnées du point culminant du massif (infobox).,EPSG:4326
+PL26,Yingde,Yīngdé,英德,Guangdong,CN,ville,113.41267,24.16588,point,15,G01,"GeoNames « Yingcheng », admin2 4418 ; concordant avec Wikipédia Yingde (24.21, 113.401)",,EPSG:4326
+PL27,Yichang (Yidu),Yíchāng,宜昌,Hubei,CN,ville (point représentatif),111.28472,30.71444,point,40,G01,"GeoNames « Yichang », admin2 4205",Yidu (IG « Yidu Yi Hong Cha ») relève de Yichang ; coordonnées de Yidu non obtenues.,EPSG:4326
+PL29,Xian d’Anhua (Dongping),Ānhuà xiàn,安化县,Hunan,CN,xian (siège),111.20753,28.37713,point,30,G01,"GeoNames « Dongping », admin2 4309","Écart de ~16 km avec les coordonnées Wikipédia Anhua_County (28.307, 111.354).",EPSG:4326
+PL30,Emei (comté de Hsinchu),Éméi xiāng,峨眉鄉,Hsinchu (Taïwan),TW,canton,121.0,24.67889,point,8,G02,"https://en.wikipedia.org/wiki/Emei,_Hsinchu",Beipu voisin (S13) non géoréférencé.,EPSG:4326
+PL31,Lugu (comté de Nantou),Lùgǔ xiāng,鹿谷鄉,Nantou (Taïwan),TW,canton,120.7331,23.75,point,8,G02,"https://en.wikipedia.org/wiki/Lugu,_Nantou","Concordant avec GeoNames « Lugu » (23.74639, 120.7525).",EPSG:4326
+PL32,Kunming,Kūnmíng,昆明,Yunnan,CN,ville,102.71833,25.03889,point,10,G01,"GeoNames « Kunming », admin2 5301",,EPSG:4326
+PL35,Lincang,Líncāng,临沧,Yunnan,CN,ville,100.09455,23.87972,point,40,G01,"GeoNames « Lincang », admin2 5309",Point de la ville ; la préfecture est vaste.,EPSG:4326
+PL36,Pu’er (Simao),Pǔ’ěr,普洱,Yunnan,CN,ville,100.97481,22.78863,point,40,G01,"GeoNames « Pu’er », admin2 5308",Ville moderne de Pu’er (ex-Simao) ; l’ancien bourg de Pu’er est l’actuel Ning’er (S32).,EPSG:4326
+PL37,Xishuangbanna,Xīshuāngbǎnnà,西双版纳,Yunnan,CN,préfecture autonome (point représentatif),100.8,22.0,point,60,G02,https://en.wikipedia.org/wiki/Xishuangbanna_Dai_Autonomous_Prefecture,Point générique de la préfecture.,EPSG:4326
+PL33,Menghai,Měnghǎi,勐海,Yunnan,CN,xian,100.4353,21.95266,point,20,G01,"GeoNames « Menghai », admin2 5328",,EPSG:4326
+PL38,Chibi (Puqi),Chìbì,赤壁,Hubei,CN,ville,113.88333,29.71667,point,20,G01,"GeoNames « Puqi », admin2 4212 (Xianning)",Yangloudong (S35) non géoréférencé.,EPSG:4326
+PL39,Xian de Yingjing,Yíngjīng xiàn,荥经县,Sichuan,CN,xian,102.84472,29.79222,point,20,G02,https://en.wikipedia.org/wiki/Yingjing_County,,EPSG:4326
+PL40,Xian de Cangwu,Cāngwú xiàn,苍梧县,Guangxi,CN,xian (siège),111.544,23.845,point,60,G02,https://en.wikipedia.org/wiki/Cangwu_County,Le bourg de Liubao n’a pas pu être géoréférencé ; point du siège du xian.,EPSG:4326
+PL41,Wuzhou,Wúzhōu,梧州,Guangxi,CN,ville,111.28848,23.48054,point,15,G01,"GeoNames « Wuzhou », admin2 4504",,EPSG:4326
+PL42,Wufeng,Wǔfēng,五峰,Hubei,CN,xian,111.074,30.157,point,25,G02,https://en.wikipedia.org/wiki/Wufeng_Tujia_Autonomous_County,Non relié à un thé faute de source lue (conservé pour contrôle).,EPSG:4326
+RG_TW,Taïwan (île),Táiwān,臺灣,Taïwan,TW,région (non ponctuelle),,,region,,G03,Natural Earth admin-1 dissous,Lien régional : aucun point dessiné.,EPSG:4326
+RG_FJ,Fujian,Fújiàn,福建,Fujian,CN,province (non ponctuelle),,,region,,G03,Natural Earth admin-1,Lien régional : aucun aplat dessiné.,EPSG:4326
+RG_HN,Hunan,Húnán,湖南,Hunan,CN,province (non ponctuelle),,,region,,G03,Natural Earth admin-1,Lien régional : aucun aplat dessiné.,EPSG:4326
+RG_YN,Yunnan,Yúnnán,云南,Yunnan,CN,province (non ponctuelle),,,region,,G03,Natural Earth admin-1,Lien régional : aucun aplat dessiné.,EPSG:4326
+RG_GX,Guangxi,Guǎngxī,广西,Guangxi,CN,région autonome (non ponctuelle),,,region,,G03,Natural Earth admin-1,Lien régional.,EPSG:4326

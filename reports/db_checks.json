@@ -1,0 +1,329 @@
+{
+ "teas": 51,
+ "places": 44,
+ "tea_place": 66,
+ "sources": 46,
+ "claims": 58,
+ "point_features": 61,
+ "errors": [],
+ "warnings": [],
+ "gis": [
+  {
+   "place_id": "PL01",
+   "province_ne": "Zhejiang",
+   "expected": "Zhejiang",
+   "match": true,
+   "dem_1km_m": 10,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL02",
+   "province_ne": "Jiangsu",
+   "expected": "Jiangsu",
+   "match": true,
+   "dem_1km_m": 7,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL03",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 1548,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL04",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 187,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL05",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 72,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL06",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 74,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL07",
+   "province_ne": "Henan",
+   "expected": "Henan",
+   "match": true,
+   "dem_1km_m": 85,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL08",
+   "province_ne": "Zhejiang",
+   "expected": "Zhejiang",
+   "match": true,
+   "dem_1km_m": 22,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL09",
+   "province_ne": "Sichuan",
+   "expected": "Sichuan",
+   "match": true,
+   "dem_1km_m": 604,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL10",
+   "province_ne": "Hubei",
+   "expected": "Hubei",
+   "match": true,
+   "dem_1km_m": 445,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL11",
+   "province_ne": "Hunan",
+   "expected": "Hunan",
+   "match": true,
+   "dem_1km_m": 39,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL12",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 612,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL13",
+   "province_ne": "Fujian",
+   "expected": "Fujian",
+   "match": true,
+   "dem_1km_m": 12,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL14",
+   "province_ne": "Guangxi",
+   "expected": "Guangxi",
+   "match": true,
+   "dem_1km_m": 59,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL15",
+   "province_ne": "Fujian",
+   "expected": "Fujian",
+   "match": true,
+   "dem_1km_m": 13,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL16",
+   "province_ne": "Fujian",
+   "expected": "Fujian",
+   "match": true,
+   "dem_1km_m": 226,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL17",
+   "province_ne": "Fujian",
+   "expected": "Fujian",
+   "match": true,
+   "dem_1km_m": 51,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL18",
+   "province_ne": "Taïwan",
+   "expected": "Taïwan",
+   "match": true,
+   "dem_1km_m": 1476,
+   "koppen": "Cwb"
+  },
+  {
+   "place_id": "PL19",
+   "province_ne": "Taïwan",
+   "expected": "Taïwan",
+   "match": true,
+   "dem_1km_m": 2182,
+   "koppen": "Cfb"
+  },
+  {
+   "place_id": "PL20",
+   "province_ne": "Taïwan",
+   "expected": "Taïwan",
+   "match": true,
+   "dem_1km_m": 2669,
+   "koppen": "ET"
+  },
+  {
+   "place_id": "PL22",
+   "province_ne": "Guangdong",
+   "expected": "Guangdong",
+   "match": true,
+   "dem_1km_m": 18,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL23",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 1624,
+   "koppen": "Cwb"
+  },
+  {
+   "place_id": "PL24",
+   "province_ne": "Anhui",
+   "expected": "Anhui",
+   "match": true,
+   "dem_1km_m": 162,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL25",
+   "province_ne": "Fujian",
+   "expected": "Fujian",
+   "match": true,
+   "dem_1km_m": 1262,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL26",
+   "province_ne": "Guangdong",
+   "expected": "Guangdong",
+   "match": true,
+   "dem_1km_m": 29,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL27",
+   "province_ne": "Hubei",
+   "expected": "Hubei",
+   "match": true,
+   "dem_1km_m": 68,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL29",
+   "province_ne": "Hunan",
+   "expected": "Hunan",
+   "match": true,
+   "dem_1km_m": 109,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL30",
+   "province_ne": "Taïwan",
+   "expected": "Taïwan",
+   "match": true,
+   "dem_1km_m": 130,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL31",
+   "province_ne": "Taïwan",
+   "expected": "Taïwan",
+   "match": true,
+   "dem_1km_m": 377,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL32",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 1897,
+   "koppen": "Cwb"
+  },
+  {
+   "place_id": "PL35",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 1472,
+   "koppen": "Cwb"
+  },
+  {
+   "place_id": "PL36",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 1323,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL37",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 555,
+   "koppen": "Aw"
+  },
+  {
+   "place_id": "PL33",
+   "province_ne": "Yunnan",
+   "expected": "Yunnan",
+   "match": true,
+   "dem_1km_m": 1171,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL38",
+   "province_ne": "Hubei",
+   "expected": "Hubei",
+   "match": true,
+   "dem_1km_m": 36,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL39",
+   "province_ne": "Sichuan",
+   "expected": "Sichuan",
+   "match": true,
+   "dem_1km_m": 759,
+   "koppen": "Cwa"
+  },
+  {
+   "place_id": "PL40",
+   "province_ne": "Guangxi",
+   "expected": "Guangxi",
+   "match": true,
+   "dem_1km_m": 49,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL41",
+   "province_ne": "Guangxi",
+   "expected": "Guangxi",
+   "match": true,
+   "dem_1km_m": 72,
+   "koppen": "Cfa"
+  },
+  {
+   "place_id": "PL42",
+   "province_ne": "Hubei",
+   "expected": "Hubei",
+   "match": true,
+   "dem_1km_m": 330,
+   "koppen": "Cfa"
+  }
+ ],
+ "status_counts": {
+  "contesté": 5,
+  "indicatif": 19,
+  "non documenté": 27
+ }
+}

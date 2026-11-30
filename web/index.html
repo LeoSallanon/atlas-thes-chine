@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas des thés de Chine — Terroirs, climat et maturation</title>
+<meta name="description" content="Atlas interactif de 51 thés chinois : lieux d’origine vérifiés, relief, climat Köppen–Geiger et classes de durée de conservation, avec sources et niveaux de preuve.">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="src/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='9' width='26' height='14' rx='5' fill='%237A2E1F'/%3E%3Ccircle cx='22' cy='16' r='4' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#tableau">Aller au tableau des 51 entrées</a>
+<header class="top">
+  <div class="titles">
+    <h1>Atlas des thés de Chine</h1>
+    <p class="sub">Terroirs, climat et maturation — 51 entrées de la liste fournie, vérifiées et localisées au niveau réellement établi</p>
+  </div>
+  <div class="actions">
+    <a class="btn primary" href="atlas-thes-chine-A3.pdf" download>Télécharger la planche A3 (PDF)</a>
+  </div>
+</header>
+<p class="warn" role="note"><strong>Les durées sont indicatives :</strong> ni date limite, ni conseil sanitaire, ni garantie de bonification.</p>
+
+<main class="layout">
+  <section class="mapwrap" aria-label="Carte interactive">
+    <div id="map" role="region" aria-label="Carte des lieux de thé. Utilisez les flèches pour déplacer la carte, plus et moins pour zoomer."></div>
+    <noscript><p class="noscript">La carte nécessite JavaScript ; le tableau ci-dessous et la <a href="atlas-thes-chine-A3.pdf">planche PDF</a> restent consultables.</p></noscript>
+  </section>
+
+  <aside class="side" aria-label="Recherche, filtres et fiche">
+    <div class="panel">
+      <label class="lbl" for="q">Rechercher un thé ou un lieu</label>
+      <input id="q" type="search" autocomplete="off" placeholder="ex. Longjing, Wuyi, 普洱, Anxi…" aria-describedby="count">
+      <p id="count" class="count" aria-live="polite"></p>
+    </div>
+
+    <details class="panel" open>
+      <summary>Filtres</summary>
+      <fieldset>
+        <legend>Famille</legend>
+        <div id="f-family" class="chips"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Classe de durée affichée</legend>
+        <div class="seg" role="radiogroup" aria-label="Classe de durée affichée">
+          <label><input type="radio" name="mode" value="orig" checked> Liste d’origine</label>
+          <label><input type="radio" name="mode" value="rev"> Classe révisée</label>
+        </div>
+        <div id="f-class" class="chips"></div>
+        <p class="hint" id="mode-hint"></p>
+      </fieldset>
+      <fieldset>
+        <legend>Statut de la durée</legend>
+        <div id="f-status" class="chips"></div>
+      </fieldset>
+      <button type="button" class="btn small" id="reset">Réinitialiser</button>
+    </details>
+
+    <details class="panel">
+      <summary>Couches</summary>
+      <div id="layers" class="layers"></div>
+      <div id="kg-legend" class="kg-legend" hidden></div>
+    </details>
+
+    <details class="panel">
+      <summary>Lecture de la carte</summary>
+      <div class="legend">
+        <p><span class="badge demo" style="--bg:#B7745A;--fg:#fff">33<i>4</i></span> numéro de l’index ; couleur = famille ; intensité et chiffre = classe de durée (1 à 6).</p>
+        <p><span class="badge demo st-indicatif" style="--bg:#D8D2C6">16<i>2</i></span> durée indicative (source partielle)</p>
+        <p><span class="badge demo st-non-documente" style="--bg:#D8D2C6">16<i>2</i></span> durée non documentée</p>
+        <p><span class="badge demo st-conteste" style="--bg:#D8D2C6">16<i>2</i></span> durée contestée par les études</p>
+        <p><span class="ring"></span> lieu dont la précision est ≥ 30 km : point représentatif, pas une plantation.</p>
+        <p class="hint">Classes : 1 = 6–12 mois · 2 = 1–2 ans · 3 = 2–5 ans · 4 = 5–15 ans · 5 = 15–30 ans · 6 = plus de 30 ans.</p>
+        <p class="hint">Frontières : Natural Earth (convention de facto). Taïwan, administré par Taipei et revendiqué par la RPC, est figuré comme entité distincte ; Aksai Chin et Arunachal Pradesh (revendications croisées) sont hachurés.</p>
+      </div>
+    </details>
+
+    <section id="card" class="card" aria-live="polite" tabindex="-1" hidden></section>
+  </aside>
+</main>
+
+<section id="tableau" class="tablewrap" aria-labelledby="t-title">
+  <h2 id="t-title">Les 51 entrées</h2>
+  <p class="hint">Le tableau suit la recherche et les filtres. Cliquez sur un en-tête pour trier, sur « Voir » pour afficher la fiche et localiser l’entrée.</p>
+  <div class="scroll" tabindex="0" role="region" aria-labelledby="t-title">
+    <table id="teatable">
+      <thead><tr>
+        <th scope="col"><button type="button" data-k="no">N°</button></th>
+        <th scope="col"><button type="button" data-k="name">Thé</button></th>
+        <th scope="col"><button type="button" data-k="family">Famille</button></th>
+        <th scope="col"><button type="button" data-k="cls">Classe d’origine</button></th>
+        <th scope="col"><button type="button" data-k="rev">Classe révisée</button></th>
+        <th scope="col"><button type="button" data-k="status">Statut</button></th>
+        <th scope="col">Lieux</th>
+        <th scope="col"><span class="sr">Action</span></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="foot">
+  <p>Données : Natural Earth (domaine public) ; Copernicus DEM GLO-90 © DLR e.V. 2010-2014 et © Airbus Defence and Space GmbH 2014-2018, fourni dans le cadre de Copernicus par l’UE et l’ESA ; Köppen–Geiger, Rubel et al. (grille 100″) ; GeoNames (CC BY 4.0) ; sources par entrée dans chaque fiche. Rendu : MapLibre GL JS (BSD-3). Polices Source Sans 3 / Source Serif 4 (OFL).</p>
+  <p>La liste initiale a été produite par une IA et est traitée comme une hypothèse de travail : chaque entrée garde son libellé et sa classe d’origine, à côté des corrections documentées.</p>
+</footer>
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

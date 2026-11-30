@@ -1,0 +1,9 @@
+# données brutes et intermédiaires lourdes : régénérées par scripts/00 à 03
+data/raw/
+data/processed/*.npy
+data/processed/*.tif
+web/node_modules/
+web/dist/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,139 @@
+{
+ "bounds_lonlat": [
+  66.0,
+  8.0,
+  144.0,
+  56.0
+ ],
+ "image_coordinates": [
+  [
+   66.0,
+   56.0
+  ],
+  [
+   144.0,
+   56.0
+  ],
+  [
+   144.0,
+   8.0
+  ],
+  [
+   66.0,
+   8.0
+  ]
+ ],
+ "relief": {
+  "source": "Copernicus DEM GLO-90 (agrégé à 0,01° puis Web Mercator)",
+  "classes_m": [
+   -500,
+   200,
+   500,
+   1000,
+   2000,
+   3000,
+   4000,
+   5000
+  ],
+  "colors": [
+   "#EEF0E3",
+   "#E8E6D0",
+   "#E0DAC0",
+   "#D5C9A8",
+   "#C8B796",
+   "#BDAA8D",
+   "#B4A58F",
+   "#CFCAC2"
+  ]
+ },
+ "koppen": {
+  "source": "Köppen–Geiger, Rubel et al., grille 100″ (via kgcpy)",
+  "groups": [
+   {
+    "label": "Tropical (A)",
+    "codes": [
+     "Af",
+     "Am",
+     "As",
+     "Aw"
+    ],
+    "color": "#B9D8B0"
+   },
+   {
+    "label": "Subtropical humide (Cfa)",
+    "codes": [
+     "Cfa"
+    ],
+    "color": "#9FC38F"
+   },
+   {
+    "label": "Subtropical à hiver sec (Cwa)",
+    "codes": [
+     "Cwa"
+    ],
+    "color": "#CCDB97"
+   },
+   {
+    "label": "Tempéré d’altitude (Cwb, Cfb…)",
+    "codes": [
+     "Cwb",
+     "Cwc",
+     "Cfb",
+     "Cfc",
+     "Csa",
+     "Csb",
+     "Csc"
+    ],
+    "color": "#8CB5A8"
+   },
+   {
+    "label": "Continental à hiver sec (Dwa/b…)",
+    "codes": [
+     "Dwa",
+     "Dwb",
+     "Dfa",
+     "Dsa",
+     "Dsb"
+    ],
+    "color": "#AFBBDB"
+   },
+   {
+    "label": "Continental froid (Dwc, Dfb, Dfc…)",
+    "codes": [
+     "Dwc",
+     "Dwd",
+     "Dfb",
+     "Dfc",
+     "Dfd",
+     "Dsc",
+     "Dsd"
+    ],
+    "color": "#8D99C4"
+   },
+   {
+    "label": "Steppe (BS)",
+    "codes": [
+     "BSh",
+     "BSk"
+    ],
+    "color": "#E6CD95"
+   },
+   {
+    "label": "Désert (BW)",
+    "codes": [
+     "BWh",
+     "BWk"
+    ],
+    "color": "#F1E0B2"
+   },
+   {
+    "label": "Toundra / glace (ET, EF)",
+    "codes": [
+     "ET",
+     "EF"
+    ],
+    "color": "#D2D3DD"
+   }
+  ]
+ }
+}

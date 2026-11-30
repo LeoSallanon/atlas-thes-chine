@@ -1,0 +1,53 @@
+{
+ "boundaries_land": {
+  "features": 91,
+  "bytes": 219605
+ },
+ "boundaries_disputed": {
+  "features": 22,
+  "bytes": 15647
+ },
+ "disputed_areas": {
+  "features": 18,
+  "bytes": 26799
+ },
+ "province_lines": {
+  "features": 76,
+  "bytes": 154392
+ },
+ "rivers": {
+  "features": 172,
+  "bytes": 352056
+ },
+ "lakes": {
+  "features": 103,
+  "bytes": 115294
+ },
+ "coastline": {
+  "features": 677,
+  "bytes": 442795
+ },
+ "cities": {
+  "features": 68,
+  "bytes": 14404
+ },
+ "province_labels": {
+  "features": 29,
+  "bytes": 4696
+ },
+ "tea_places": {
+  "bytes": 23133
+ },
+ "places": {
+  "bytes": 21943
+ },
+ "koppen_c_limit": {
+  "bytes": 37942
+ },
+ "relief.jpg": {
+  "bytes": 833216
+ },
+ "koppen.png": {
+  "bytes": 92916
+ }
+}

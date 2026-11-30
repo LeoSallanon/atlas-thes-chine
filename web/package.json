@@ -1,0 +1,19 @@
+{
+  "name": "atlas-thes-chine-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Atlas web des thés de Chine (MapLibre GL JS, site statique)",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "test": "node tests/run.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "5.24.0"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

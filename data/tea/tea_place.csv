@@ -1,0 +1,67 @@
+tea_id,place_id,role,source_id
+T01,PL01,origine traditionnelle,S02
+T02,PL02,origine (aire IG),S25
+T03,PL03,origine,S26
+T04,PL04,origine présumée (à vérifier),S01
+T05,PL06,"origine (nom, ville)",S03
+T05,PL05,production (mont Qiyun),S23
+T05,PL12,production,S23
+T06,PL07,origine,S04
+T07,PL08,origine,S27
+T08,PL09,origine (district de Mingshan),S10
+T09,PL10,aire IG,S28
+T10,PL11,origine,S06
+T11,PL09,origine (mont Meng),S08
+T12,PL12,origine,S07
+T13,PL13,parfumage / origine du procédé,S29
+T14,PL14,parfumage / fleurs,S24
+T15,PL15,origine,S31
+T15,PL16,origine,S31
+T16,PL15,production (cultivar Fuding Da Bai),S18
+T16,PL16,production (cultivar Zhenghe Da Bai),S18
+T17,PL17,origine (IG),S01
+T18,PL18,origine régionale,S12
+T19,PL19,origine régionale (rattachement à vérifier),S12
+T20,PL20,origine régionale,S12
+T21,RG_TW,"sélection et culture (cultivar, non localisé)",S11
+T22,PL22,"origine (mont Fenghuang, rattachement à vérifier)",S34
+T23,PL22,"origine (mont Fenghuang, rattachement à vérifier)",S34
+T24,PL23,origine (à confirmer),S33
+T25,PL24,origine,S15
+T26,PL25,origine,S16
+T27,PL25,origine selon la liste fournie (non vérifiée),
+T28,PL26,origine (IG Yingde Hong Cha),S01
+T29,PL27,origine (IG Yidu),S01
+T30,RG_HN,région (non localisée),
+T31,PL30,centre de production,S13
+T32,PL17,style d’Anxi,S01
+T33,PL25,origine (IG),S01
+T34,PL25,origine (IG Wuyi Yan Cha),S34
+T35,PL25,"origine (IG Wuyi Yan Cha, rattachement générique)",S01
+T36,PL31,origine (village de Dongding),S12
+T37,PL32,mise au point du procédé (1973),S32
+T37,RG_YN,production (Yunnan),S32
+T38,PL29,origine,S21
+T39,PL29,origine,S21
+T40,PL29,origine,S21
+T41,PL38,production (Chibi),S35
+T42,PL09,production,S36
+T42,PL39,production historique,S36
+T43,PL15,production (liste fournie),S19
+T43,PL16,production (liste fournie),S19
+T44,PL15,production,S18
+T44,PL16,production,S18
+T45,PL15,production selon la liste fournie (non vérifiée),
+T45,PL16,production selon la liste fournie (non vérifiée),
+T46,PL40,"origine (bourg de Liubao, non géoréférencé)",S20
+T46,PL41,préfecture / commerce (liste fournie),
+T47,PL24,production actuelle (Luxi),S22
+T47,PL06,origine du nom,S23
+T48,RG_TW,région (non localisée),S12
+T48,RG_FJ,région (non localisée),
+T49,PL37,"production (six grandes montagnes, Mengla)",S32
+T49,PL35,production,S32
+T49,PL36,production (Simao),S32
+T50,PL29,origine,S21
+T51,PL40,"origine (bourg de Liubao, non géoréférencé)",S20
+T51,PL41,préfecture / commerce (liste fournie),

@@ -1,0 +1,208 @@
+{
+ "date": "2026-11-30T10:25:31.249Z",
+ "base": "/atlas-thes-chine/",
+ "passed": 40,
+ "failed": 0,
+ "results": [
+  {
+   "name": "bureau : chargement sans erreur JS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : aucune ressource en échec sous le chemin de base",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : canvas de carte présent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : marqueurs (lieux ou groupes) affichés",
+   "ok": true,
+   "detail": "8 marqueurs"
+  },
+  {
+   "name": "bureau : tableau accessible complet (51 lignes)",
+   "ok": true,
+   "detail": "51 lignes"
+  },
+  {
+   "name": "bureau : recherche « liu bao »",
+   "ok": true,
+   "detail": "2 lignes"
+  },
+  {
+   "name": "bureau : recherche en hanzi « 普洱 »",
+   "ok": true,
+   "detail": "2 lignes"
+  },
+  {
+   "name": "bureau : Entrée ouvre la fiche du premier résultat",
+   "ok": true,
+   "detail": "Tieguanyin d’Anxi, style qingxiang (peu torréfié)"
+  },
+  {
+   "name": "bureau : la fiche cite des sources",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : filtre famille « thés verts »",
+   "ok": true,
+   "detail": "11 lignes"
+  },
+  {
+   "name": "bureau : mode « classe révisée » (badges non établis grisés)",
+   "ok": true,
+   "detail": "27 badges grisés"
+  },
+  {
+   "name": "bureau : couche Köppen activable",
+   "ok": true,
+   "detail": "visible"
+  },
+  {
+   "name": "bureau : PDF téléchargeable (200, application/pdf)",
+   "ok": true,
+   "detail": "200 7692548 octets"
+  },
+  {
+   "name": "bureau : premier Tab = lien d'évitement",
+   "ok": true,
+   "detail": "skip:Aller au tableau des 51 entrée"
+  },
+  {
+   "name": "bureau : champ de recherche atteignable au clavier",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : badge activable au clavier (Entrée)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : tous les contrôles ont un nom accessible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "bureau : pas de défilement horizontal de la page",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "name": "bureau : lien direct ?the=T51",
+   "ok": true,
+   "detail": "Liu Bao d’avant 1990 (lots anciens)"
+  },
+  {
+   "name": "sans WebGL : message de repli et tableau complet",
+   "ok": true,
+   "detail": "51 lignes, repli=1, erreurs=0"
+  },
+  {
+   "name": "sans WebGL : fiche consultable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : chargement sans erreur JS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : aucune ressource en échec sous le chemin de base",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : canvas de carte présent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : marqueurs (lieux ou groupes) affichés",
+   "ok": true,
+   "detail": "3 marqueurs"
+  },
+  {
+   "name": "mobile : tableau accessible complet (51 lignes)",
+   "ok": true,
+   "detail": "51 lignes"
+  },
+  {
+   "name": "mobile : recherche « liu bao »",
+   "ok": true,
+   "detail": "2 lignes"
+  },
+  {
+   "name": "mobile : recherche en hanzi « 普洱 »",
+   "ok": true,
+   "detail": "2 lignes"
+  },
+  {
+   "name": "mobile : Entrée ouvre la fiche du premier résultat",
+   "ok": true,
+   "detail": "Tieguanyin d’Anxi, style qingxiang (peu torréfié)"
+  },
+  {
+   "name": "mobile : la fiche cite des sources",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : filtre famille « thés verts »",
+   "ok": true,
+   "detail": "11 lignes"
+  },
+  {
+   "name": "mobile : mode « classe révisée » (badges non établis grisés)",
+   "ok": true,
+   "detail": "16 badges grisés"
+  },
+  {
+   "name": "mobile : couche Köppen activable",
+   "ok": true,
+   "detail": "visible"
+  },
+  {
+   "name": "mobile : PDF téléchargeable (200, application/pdf)",
+   "ok": true,
+   "detail": "200 7692548 octets"
+  },
+  {
+   "name": "mobile : premier Tab = lien d'évitement",
+   "ok": true,
+   "detail": "skip:Aller au tableau des 51 entrée"
+  },
+  {
+   "name": "mobile : champ de recherche atteignable au clavier",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : groupes de marqueurs focalisables",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : tous les contrôles ont un nom accessible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile : pas de défilement horizontal de la page",
+   "ok": true,
+   "detail": "0px"
+  },
+  {
+   "name": "mobile : lien direct ?the=T51",
+   "ok": true,
+   "detail": "Liu Bao d’avant 1990 (lots anciens)"
+  }
+ ]
+}

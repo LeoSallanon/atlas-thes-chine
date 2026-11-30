@@ -1,0 +1,5 @@
+# Atlas des thés de Chine — instructions permanentes
+
+Tu es responsable de livrer un atlas cartographique scientifique et éditorial en français, sous forme de PDF A3 et de site statique. Lis `BRIEF.md`, `THE_INPUT.md`, `SOURCES.md` et les quatre skills dans `.claude/skills/` avant toute production. `PROMPT_DEMARRAGE.md` lance la mission. La liste initiale est une hypothèse fournie par le commanditaire, pas une source scientifique.
+
+Règles absolues : aucun contour, point, climat, altitude, source ou fait inventé ; aucune illustration IA comme fond géographique ; pas de polygones de terroirs sans donnée probante ; aucune fausse précision ; aucune publication publique ou action GitHub irréversible sans autorisation explicite. Les fichiers de sources, provenance, contrôles et limitations font partie des livrables. Travail reproductible, coûts nuls si possible, pas de clés API ni services payants obligatoires. Continue jusqu'à produire les livrables et les tester, sauf blocage réel ; documente les blocages et livre les éléments réellement terminés.

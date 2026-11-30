@@ -1,0 +1,59 @@
+claim_id,tea_id,field,statement_fr,source_id,quote,support,confidence,accessed
+C001,T01,origine,"Longjing : village de Longjing près du lac de l’Ouest, Hangzhou",S02,It is traditionally produced in the area surrounding Longjing Village near West Lake in the city of Hangzhou,étaye,moyenne,2026-11-30
+C002,T01,origine,Aire « West Lake Longjing » limitée à 168 km²,S02,only tea grown within the 168-square-kilometer region may be labeled 'West Lake Longjing.',étaye,moyenne,2026-11-30
+C003,T02,origine,"Biluochun : monts Dongting, lac Tai, Suzhou",S25,produced in Dongting Mountain by Taihu Lake in Suzhou City of Jiangsu Province,étaye,haute,2026-11-30
+C004,T02,origine,IG Dongting (shan) Biluochun cha – annexe V,S01,洞庭(山)碧螺春茶 Dongting Mountain Biluochun Tea,étaye,haute,2026-11-30
+C005,T03,origine,Huangshan Maofeng : feuille issue de la région,S26,the tea can be only labeled as Huangshan Maofeng when its raw leaves are produced in the region,étaye,moyenne,2026-11-30
+C006,T04,origine,IG Taiping Hou Kui – annexe V (sans localisation infra-provinciale lue),S01,太平猴魁茶 Taiping Hou Kui Tea,partiel,faible,2026-11-30
+C007,T05,origine,Lu’an Guapian : ville de Lu’an,S03,"is a green tea from Lu'an City, Anhui Province, China",étaye,haute,2026-11-30
+C008,T05,origine,"Produit dans les xian de Lu’an, Jinzhai et Huoshan",S23,"produced in three counties of Anhui Province: Lu'an, Jinzhai and Huoshan counties.",étaye,moyenne,2026-11-30
+C009,T06,origine,"Xinyang Maojian : Xinyang, Henan, 500–800 m",S04,"is a green tea produced in Xinyang, Henan",étaye,haute,2026-11-30
+C010,T07,origine,Anji Baicha : xian d’Anji ; cultivar découvert en 1982,S27,"originally produced in Anji County, Zhejiang Province, China",étaye,haute,2026-11-30
+C011,T07,famille,Anji Baicha est un thé vert,S05,Anji bai cha— green,étaye,haute,2026-11-30
+C012,T08,origine,"Thé du mont Mengding : district de Mingshan, Ya’an",S10,"Mengding Mountain Tea is produced in Mingshan District of Ya'an City, Sichuan Province.",étaye,haute,2026-11-30
+C013,T09,origine,Aire IG Enshi Yulu : ville d’Enshi,S28,The scope of the Enshi Yulu protection area is Enshi City of Hubei Province.,étaye,haute,2026-11-30
+C014,T09,procédé,Thé vert fixé à la vapeur,S28,a kind of steamed needle shaped green tea,étaye,haute,2026-11-30
+C015,T10,origine,Junshan Yinzhen : île de Junshan,S06,is a yellow tea from Junshan Island of the Hunan Province in China,étaye,haute,2026-11-30
+C016,T10,origine,Île au milieu du lac Dongting,S09,located in the middle part of Dongting Lake,étaye,haute,2026-11-30
+C017,T11,origine,"Mengding Huangya : mont Meng, Ya’an",S08,"Meng Ding Huangya (蒙頂黃芽): from Mt. Meng, Ya'an, Sichuan Province",étaye,moyenne,2026-11-30
+C018,T12,origine,Huoshan Huangya : xian de Huoshan,S07,is a yellow tea from Huoshan County of Anhui Province in China,étaye,haute,2026-11-30
+C019,T13,origine,"Fuzhou, ville majeure et origine du procédé du thé au jasmin",S29,is regarded as the origin of the jasmine tea production process.,étaye,haute,2026-11-30
+C020,T13,conservation,Thé au jasmin à consommer quelques mois après ouverture,S29,should be consumed within a few months of opening the container,partiel,faible,2026-11-30
+C021,T14,origine,IG Hengxian Mo Li Hua Cha – annexe III,S01,横县茉莉花茶 Hengxian Mo Li Hua Cha,étaye,haute,2026-11-30
+C022,T14,toponymie,Xian de Heng renommé Hengzhou (2021),S24,Hengxian county was officially named Hengzhou city on July 29.,étaye,haute,2026-11-30
+C023,T15,origine,Baihao Yinzhen : xian de Fuding et Zhenghe,S31,"Fuding and Zhenghe counties, Fujian Province",étaye,haute,2026-11-30
+C024,T16,cultivar,"Bai Mudan : Fuding Da Bai à l’est, Zhenghe Da Bai au nord du Fujian",S18,"In eastern Fujian, the cultivar Fuding Da Bai is used.",étaye,moyenne,2026-11-30
+C025,T15,conservation,"Thé blanc de Zhenghe : changements faibles 3–6 mois, marqués 6–12 mois",S46,small from 3 months to 6 months and large from 6 months to 12 months,partiel,moyenne,2026-11-30
+C026,T17,origine,IG Anxi Tie Guan Yin – annexe III,S01,安溪铁观音 Anxi Tie Guan Yin,étaye,haute,2026-11-30
+C027,T19,altitude,Lishan cultivé au-dessus de 2 200 m,S12,"Grown at altitudes above 2,200 meters",étaye,moyenne,2026-11-30
+C028,T20,altitude,Dayuling cultivé au-dessus de 2 500 m,S12,"Grown at altitudes above 2,500 meters.",étaye,moyenne,2026-11-30
+C029,T21,nature,Jin Xuan = cultivar sélectionné par la TRES,S12,A new cultivar developed by TRES through selective breeding.,étaye,haute,2026-11-30
+C030,T21,altitude,Contradiction : cultivé en altitude (S11) / peu adapté à la haute montagne (S12),S11,Jin Xuan tea is cultivated at higher altitudes,contredit,faible,2026-11-30
+C031,T22,origine,"Dancong : mont Fenghuang, village de Wudong",S34,On Fenghuang Mountain (Fènghuáng Shān 凤凰山),indice,moyenne,2026-11-30
+C032,T23,nom,Ya Shi Xiang a pour nom standard Yinhua Xiang,S34,Standard name: Yinhua Xiang (银花香),indice,moyenne,2026-11-30
+C033,T22,origine,IG Fenghuang Dan Cong – annexe III,S01,凤凰单丛 Fenghuang Dan Cong,étaye,haute,2026-11-30
+C034,T25,origine,Keemun : exclusivement xian de Qimen ; 1875,S15,Original Keemun is produced exclusively in the Qimen County in the south of Anhui province.,étaye,haute,2026-11-30
+C035,T26,origine,Lapsang : monts Wuyi ; variante non fumée à Tongmuguan,S16,The tea originates from the Wuyi Mountains region of Fujian,étaye,haute,2026-11-30
+C036,T28,origine,IG Yingde Hong Cha – annexe III,S01,英德红茶 Yingde Hong Cha,étaye,haute,2026-11-30
+C037,T29,origine,IG Yidu Yi Hong Cha – annexe III,S01,宜都宜红茶 Yidu Yi Hong Cha,étaye,haute,2026-11-30
+C038,T31,origine,Oriental Beauty : comté de Hsinchu ; Beipu et Emei,S13,Beipu and Emei in Hsinchu County are noted centers of production,étaye,haute,2026-11-30
+C039,T32,procédé,La torréfaction réduit amertume et astringence (pas de donnée de stockage),S42,"Roasting decreases bitterness, astringency but increases sweet aftertaste.",partiel,moyenne,2026-11-30
+C040,T33,origine,IG Wuyishan Da Hong Pao – annexe III,S01,武夷山大红袍 Wuyishan Da Hong Pao,étaye,haute,2026-11-30
+C041,T34,cultivar,Rou Gui = cultivar de thé de roche de Wuyi,S34,Wuyi rock tea cultivar Rougui (肉桂),indice,moyenne,2026-11-30
+C042,T36,origine,"Dong Ding : village de Dongding, Lugu, Nantou (1855)",S12,"planted them in Dongding Village ( Lugu, Nantou County).",étaye,haute,2026-11-30
+C043,T37,histoire,Wodui mis au point en 1973 par la fabrique de Kunming,S32,The wòduī (渥堆) fermentation process developed in 1973 by the Kunming Tea Factory.,étaye,moyenne,2026-11-30
+C044,T37,conservation,Certains collectionneurs : shu à ne pas vieillir plus d’une décennie,S32,"Some tea collectors believe ""ripened"" Shu Cha should not be aged for more than a decade.",partiel,faible,2026-11-30
+C045,T38,origine,"Anhua, l’une des origines du hei cha",S21,Anhua County in Yiyang City is one of the origins of Chinese dark tea,étaye,haute,2026-11-30
+C046,T40,patrimoine,Savoir-faire Qianliang et Fuzhuan inscrit à l’UNESCO (2022),S21,the craftsmanship of Qianliang tea and Fuzhuan tea was inscribed on the UNESCO Representative List,étaye,haute,2026-11-30
+C047,T41,origine,"Qing Zhuan : ville de Xianning, Chibi (source commerciale)",S35,"Qīng Zhuān is produced in Xiánníng City (咸宁市, Xiánníng Shì), Hubei Province",indice,faible,2026-11-30
+C048,T41,conservation,Potentiel « pratiquement illimité » (affirmation commerciale non démontrée),S35,Practically unlimited.,non retenu,faible,2026-11-30
+C049,T42,conservation,« Âge optimal 5–15 ans » (affirmation commerciale),S36,Optimal age for drinking — 5–15 years.,indice,faible,2026-11-30
+C050,T43,conservation,"Bai Mudan 15/16 ans : baisse des flavanols, goût plus doux",S41,"the concentrations of flavanols, dimeric catechins, and amino acids decreased over time",partiel,moyenne,2026-11-30
+C051,T44,conservation,Aucun pic de bonification démontré (échantillons 0–3 et 15/16 ans),S41,transitioned into a sweeter and mellower taste profile,partiel,moyenne,2026-11-30
+C052,T47,origine,"Liu An aujourd’hui Qimen An Cha, autour de Luxi (sud du xian de Qimen)",S22,"a tea produced in the traditional tea villages around Luxi (芦溪) in southern Qimen County, Anhui.",indice,moyenne,2026-11-30
+C053,T47,conservation,Idéalement vieilli au moins trois ans,S23,It should ideally be aged for at least three years,indice,faible,2026-11-30
+C054,T49,conservation,Sheng suivi 1–10 ans : tournants à 3 et 8 ans,S43,key turning points in the third and eighth years of storage,partiel,moyenne,2026-11-30
+C055,T49,conservation,Vieillissement « jusqu’à plusieurs décennies » présenté comme une croyance,S32,is believed to benefit from careful aging for up to several decades.,non retenu,faible,2026-11-30
+C056,T49,origine,Six grandes montagnes à thé au nord du xian de Mengla (Xishuangbanna),S32,"a group of mountains in the north of Mengla County, Xishuangbanna, Yunnan",étaye,moyenne,2026-11-30
+C057,T01,conservation,Thé vert : qualité mieux préservée à −20 °C qu’à 25 °C ou 40 °C après 12 mois,S40,"tea samples stored at −20 °C retained their emerald green colour, tender aroma, and refreshing taste",partiel,moyenne,2026-11-30
+C058,T01,conservation,Thé vert : perte de saveur en général sous un an (encyclopédique),S17,"While green tea usually loses its flavour within a year, black tea retains its flavour for several years.",partiel,faible,2026-11-30
